@@ -1,5 +1,5 @@
 # RollFor
-A World of Warcraft (1.12.1 and 2.5.2) addon that manages rolling for items.  
+A World of Warcraft (1.12.1 and 2.5.2) addon that manages rolling for items. (Modified to work with the Yeah Nah loot system)
 
 ## Demo
 
